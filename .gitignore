@@ -1,0 +1,4 @@
+moj
+server.log
+*.log
+.DS_Store
